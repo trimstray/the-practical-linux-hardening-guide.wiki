@@ -259,7 +259,7 @@ This feature is activated when a flood condition is detected, and enables the sy
 
 ```bash
 # Add to /etc/sysctl.d/network-stack.conf
-net.ipv4.conf.all.accept_source_route = 0
+net.ipv4.tcp_syncookies = 1
 ```
 
 <sup><a href="https://static.open-scap.org/ssg-guides/ssg-rhel7-guide-C2S.html#xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_tcp_syncookies">C2S/CIS: CCE-27495-1 (Medium)</a></sup>
