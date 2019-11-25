@@ -36,7 +36,7 @@ Currently more used is SHA-512 based hash (`sha512crypt`), which is similar in s
 
 #### Solution
 
-###### Set properly password hashes in /etc/shadow
+###### Set properly password hashes in /etc/pam.d/system-auth
 
 ```bash
 password sufficient pam_unix.so sha512 shadow nullok try_first_pass use_authtok
